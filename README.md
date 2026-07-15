@@ -4,7 +4,7 @@ A checklist of 29 common Next.js (App Router) mistakes: why each one hurts, and 
 
 Use it before your next PR, during code reviews, or as you build, to make sure you're actually leveraging the framework instead of fighting it.
 
-> **Credit:** This cheatsheet was written by **[Ankita Kulkarni](https://twitter.com/kulkarniankita9)**. This repo just makes it easy to read, search, and reference. All content credit goes to her. See [CREDITS.md](CREDITS.md).
+> **Credit:** This cheatsheet was written by **[Ankita Kulkarni](https://twitter.com/kulkarniankita9)**. This repo just makes it easy to read, search, and reference. All content credit goes to her. Original source: [Notion page](https://innate-noodle-e82.notion.site/Next-js-Common-Mistakes-Cheatsheet-2f5b184c73a88000b788fb1bf0722d61). See [CREDITS.md](CREDITS.md).
 
 ---
 
